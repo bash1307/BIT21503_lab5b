@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS campus_db;
+USE campus_db;
+
+CREATE TABLE students (
+    matric VARCHAR(10) NOT NULL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    programme VARCHAR(30) NOT NULL
+);
